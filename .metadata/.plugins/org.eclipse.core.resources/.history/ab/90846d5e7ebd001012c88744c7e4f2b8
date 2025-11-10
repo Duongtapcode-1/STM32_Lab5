@@ -1,0 +1,19 @@
+/*
+ * parser.c
+ *
+ *  Created on: Nov 7, 2025
+ *      Author: Duong Nguyen
+ */
+
+#include "parser.h"
+#include "global.h"
+#include "string.h"
+//type struct{
+//
+//};
+void command_parser_fsm(){
+	 	 static
+	switch(status){
+	case
+	}
+}

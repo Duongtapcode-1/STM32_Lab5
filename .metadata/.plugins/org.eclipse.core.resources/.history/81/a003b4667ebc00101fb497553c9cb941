@@ -1,0 +1,17 @@
+/*
+ * parser.c
+ *
+ *  Created on: Nov 7, 2025
+ *      Author: Duong Nguyen
+ */
+
+#include "main.h"
+#include "parser.h"
+
+uint32_t ADC_value = 0;
+type struct{
+
+};
+void command_parser_fsm(){
+
+}
